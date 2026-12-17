@@ -1,17 +1,18 @@
 # LinkedIn Network Tools
 
-A Chrome extension (Manifest V3) for linkedin.com. It does three things:
+A Chrome extension (Manifest V3) for linkedin.com that helps you tidy up who you follow and size up people before connecting. It does four things:
 
-1. **Bulk unfollow.** On [Following](https://www.linkedin.com/mynetwork/network-manager/people-follow/following/) it marks each person as **Connection** or **Not connected**. It then unfollows the ones you tick, with a delay between each.
-2. **Network size on cards.** On [Grow](https://www.linkedin.com/mynetwork/grow/), other My Network pages and people search, each card gets a 👥 followers / 🔗 connections badge. The colour shows the size: grey under 1K, blue from 1K, orange from 10K.
+1. **Bulk unfollow.** On [Following](https://www.linkedin.com/mynetwork/network-manager/people-follow/following/) it marks each person as **Connection**, **Not connected** or **Request pending**. It then unfollows the ones you tick, with a delay between each.
+2. **Network size on cards.** On [Grow](https://www.linkedin.com/mynetwork/grow/), other My Network pages and people search, each card gets a 👥 follower-count badge. The colour shows the size: grey under 1K, blue from 1K, orange from 10K.
 3. **Followers page tags.** On [Followers](https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/) each row is tagged **Connection**, **Not connected** or **Request pending**. Your connections list downloads automatically the first time and is then cached for a day.
 4. **Hover card.** Hover over any link to a profile to see that person's network size, connection degree, recent jobs, total years of experience, and education.
 
 ## Install
 
-1. Open `chrome://extensions` and turn on **Developer mode**.
-2. Click **Load unpacked** and select this folder.
-3. Reload any LinkedIn tabs that were already open.
+1. Download this repo: `git clone https://github.com/Mysterious-Owl/linkedin-network-tools.git`, or use **Code → Download ZIP** and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder.
+4. Reload any LinkedIn tabs that were already open.
 
 ## Bulk unfollow workflow
 
@@ -55,3 +56,7 @@ Keep batches small. Fast mass unfollowing is the kind of thing that gets LinkedI
 | `popup.html/js` | Settings toggles, self-test, clear cache |
 
 Scripts load in that order (see `manifest.json`) and share the global `LIT` object.
+
+## Disclaimer
+
+This is an unofficial personal project. It is not affiliated with, endorsed by, or supported by LinkedIn. It relies on LinkedIn's undocumented internal API and page markup, which can change at any time. LinkedIn's User Agreement restricts automated activity, so use the bulk-unfollow feature sparingly and at your own risk.
