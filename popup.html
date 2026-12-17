@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 300px; margin: 0; padding: 14px; font: 13px/1.4 system-ui, sans-serif; background: #17171b; color: #eee; }
+    h1 { font-size: 15px; margin: 0 0 10px; }
+    .row { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+    .row label { flex: 1; }
+    a.link { display: block; padding: 8px 10px; margin: 6px 0; border-radius: 7px; background: #2b2b33; color: #eee; text-decoration: none; }
+    a.link:hover { background: #363640; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 7px; font: inherit; cursor: pointer; margin-top: 8px; background: #2b2b33; color: #eee; }
+    button.primary { background: #0a66c2; color: #fff; font-weight: 600; }
+    pre { white-space: pre-wrap; word-break: break-all; font: 11px/1.5 ui-monospace, monospace; background: #0f0f12; padding: 8px; border-radius: 6px; margin: 8px 0 0; max-height: 220px; overflow-y: auto; }
+    .hint { color: #888; font-size: 11px; margin-top: 10px; }
+    hr { border: 0; border-top: 1px solid #2b2b33; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>LinkedIn Network Tools</h1>
+
+  <div class="row"><label for="badges">Show follower/connection counts on cards</label><input type="checkbox" id="badges" /></div>
+  <div class="row"><label for="hover">Experience &amp; education on hover</label><input type="checkbox" id="hover" /></div>
+
+  <a class="link" href="https://www.linkedin.com/mynetwork/network-manager/people-follow/following/" target="_blank">↗ Bulk unfollow (Following page)</a>
+  <a class="link" href="https://www.linkedin.com/mynetwork/grow/" target="_blank">↗ Grow page (counts on cards)</a>
+
+  <hr />
+  <button class="primary" id="test">Test on this tab</button>
+  <button id="clear">Clear cached profile data</button>
+  <pre id="out" hidden></pre>
+  <div class="hint" id="cache"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

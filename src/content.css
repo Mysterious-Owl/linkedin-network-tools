@@ -1,0 +1,132 @@
+/* Everything injected into LinkedIn. All classes are prefixed lit- to avoid clashing with the page. */
+
+.lit-badge, .lit-tip, .lit-panel {
+  font-family: -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+.lit-muted { color: #888; font-weight: 400; }
+
+/* follower-count colours: < 1K, < 10K, 10K+ */
+.lit-t1 { color: #555; }
+.lit-t2 { color: #0a66c2; }
+.lit-t3 { color: #b24020; }
+
+/* ---------- badges & tags ---------- */
+.lit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.lit-overlay {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  z-index: 5;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+.lit-inline { margin-right: 10px; }
+.lit-check { display: inline-flex; cursor: pointer; }
+.lit-check input { width: 16px; height: 16px; margin: 0; cursor: pointer; accent-color: #cc1016; }
+.lit-tag { padding: 2px 7px; border-radius: 999px; font-size: 11px; background: #eef3f8; color: #555; }
+.lit-tag.lit-conn { background: #e6f4ea; color: #1e7b34; }
+.lit-tag.lit-not { background: #fdecea; color: #b3261e; }
+.lit-tag.lit-pend { background: #fff4e5; color: #a15c00; }
+.lit-tag.lit-done { background: #ececec; color: #777; }
+
+/* ---------- hover card ---------- */
+.lit-tip {
+  position: fixed;
+  z-index: 2147483000;
+  width: 340px;
+  max-width: calc(100vw - 16px);
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #1d2226;
+  color: #e9e9e9;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+}
+.lit-tip b { color: #fff; font-weight: 600; }
+.lit-tip .lit-muted { color: #8c959f; font-size: 12px; }
+.lit-tip .lit-t1 { color: #ccc; }
+.lit-tip .lit-t2 { color: #70b5f9; }
+.lit-tip .lit-t3 { color: #f5a25d; }
+.lit-name { font-size: 15px; font-weight: 700; color: #fff; }
+.lit-head { margin-top: 2px; font-size: 12px; color: #b8b8b8; }
+.lit-row { margin-top: 8px; }
+.lit-stats { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.lit-deg { padding: 1px 6px; border-radius: 4px; background: #38434f; font-size: 11px; }
+.lit-sec {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #38434f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9aa5b1;
+}
+.lit-item { margin-top: 5px; }
+.lit-more { margin-top: 4px; }
+
+/* ---------- unfollow panel ---------- */
+.lit-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147482000;
+  width: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #fff;
+  color: #1d2226;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.lit-ph {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background: #0a66c2;
+  color: #fff;
+  cursor: move;
+  user-select: none;
+  touch-action: none;
+}
+.lit-panel .lit-x { all: unset; cursor: pointer; font-size: 18px; line-height: 1; padding: 0 4px; }
+.lit-min .lit-pb { display: none; }
+.lit-pb { padding: 10px 12px 12px; }
+.lit-stat { margin-bottom: 8px; font-size: 12px; color: #555; }
+.lit-stat .lit-conn { color: #1e7b34; }
+.lit-stat .lit-not { color: #b3261e; }
+.lit-stat .lit-pend { color: #a15c00; }
+.lit-sub { margin: 8px 0 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #777; }
+.lit-hint { margin-bottom: 4px; font-size: 11px; color: #888; }
+.lit-btns { display: flex; gap: 6px; margin-bottom: 6px; }
+.lit-panel button:not(.lit-x) {
+  flex: 1;
+  padding: 6px 4px;
+  border: 1px solid #c7d1db;
+  border-radius: 6px;
+  background: #f3f6f8;
+  color: #1d2226;
+  font: 600 11.5px system-ui, sans-serif;
+  cursor: pointer;
+}
+.lit-panel button:not(.lit-x):hover { background: #e3e9ef; }
+.lit-panel button.lit-go { width: 100%; padding: 7px 8px; border-color: #cc1016; background: #cc1016; color: #fff; font-size: 13px; }
+.lit-panel button.lit-go.lit-stop { border-color: #555; background: #555; }
+.lit-panel button.lit-go:disabled { opacity: 0.45; cursor: default; }
+.lit-opts { margin: 8px 0; font-size: 12px; color: #555; }
+.lit-opts input { width: 44px; padding: 2px 4px; border: 1px solid #c7d1db; border-radius: 4px; font: 12px system-ui, sans-serif; }
+.lit-log { min-height: 16px; margin-top: 8px; font-size: 11px; color: #666; word-break: break-word; }
